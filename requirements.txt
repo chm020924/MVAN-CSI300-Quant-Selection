@@ -1,0 +1,19 @@
+# 数据处理和分析
+numpy==1.24.3
+pandas==2.0.2
+scikit-learn==1.2.2
+tqdm==4.65.0
+
+# 机器学习框架
+torch==2.0.1
+lightgbm==3.3.5
+
+# 可视化
+matplotlib==3.7.1
+seaborn==0.12.2
+
+# 技术指标计算
+TA-Lib
+
+# 文件处理
+pyarrow==12.0.1 
